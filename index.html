@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anas Tech | Laptops, Phones &amp; Gadgets in Pakistan</title>
+  <meta name="description" content="Shop genuine laptops, smartphones, headphones, smartwatches and cameras at Anas Tech. Free shipping on all orders, secure payments and friendly support from Karachi.">
+  <meta name="theme-color" content="#2563EB">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anas Tech | Premium Electronics, Shipped Free">
+  <meta property="og:description" content="Laptops, phones, audio, watches and cameras from trusted global brands. Free shipping on all orders.">
+  <meta property="og:image" content="m1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='43' font-size='34' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="m1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p class="noscript">Please enable JavaScript to browse products and use the cart.</p></noscript>
+
+<header class="header" id="top">
+  <div class="wrap bar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="ri-menu-line"></i></button>
+    <a href="#top" class="logo">Anas <span>Tech</span></a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#top">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Products</a>
+      <a href="#deals">Deals</a>
+      <a href="#brands">Brands</a>
+      <a href="#contact">Support</a>
+    </nav>
+
+    <form class="search" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="Search for products..." aria-label="Search products">
+      <button type="submit" aria-label="Search"><i class="ri-search-line"></i></button>
+    </form>
+
+    <div class="actions">
+      <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search"><i class="ri-search-line"></i></button>
+      <button class="icon-btn" id="wishBtn" aria-label="Wishlist"><i class="ri-heart-line"></i><b class="count" id="wishCount">0</b></button>
+      <button class="icon-btn" id="cartBtn" aria-label="Open cart"><i class="ri-shopping-cart-line"></i><b class="count" id="cartCount">0</b></button>
+      <button class="icon-btn hide-sm" aria-label="Account"><i class="ri-user-line"></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1>Premium tech, <em>shipped free</em> to your door.</h1>
+        <p>Premium electronics and innovative gadgets from trusted global brands. Competitive prices, secure payments and fast delivery, built around your everyday digital life.</p>
+        <p class="rating"><span class="stars">★★★★★</span> <b>4.9/5</b> <small>(2.3K reviews)</small></p>
+
+        <ul class="perks">
+          <li><i class="ri-group-line"></i><div><b>50K+</b><span>Happy customers</span></div></li>
+          <li><i class="ri-truck-line"></i><div><b>Free shipping</b><span>On all orders</span></div></li>
+          <li><i class="ri-shield-check-line"></i><div><b>Secure payments</b><span>100% protected</span></div></li>
+        </ul>
+
+        <div class="btns">
+          <a href="#products" class="btn btn-primary">Shop now</a>
+          <a href="#deals" class="btn btn-light">Explore deals</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="m1.png" alt="MacBook laptop" width="620" height="420" fetchpriority="high" decoding="async">
+        <div class="float-card fc1"><i class="ri-truck-line"></i> Free shipping on all orders</div>
+        <div class="float-card fc2"><span class="stars">★</span> <b>4.9/5</b> from 2.3K reviews</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="Our promises">
+    <div class="wrap trust-grid">
+      <div><i class="ri-shield-check-line"></i><b>Brand warranty</b><span>Genuine, sealed products</span></div>
+      <div><i class="ri-truck-line"></i><b>Free shipping</b><span>On every order</span></div>
+      <div><i class="ri-refund-2-line"></i><b>7-day returns</b><span>Simple refund process</span></div>
+      <div><i class="ri-customer-service-2-line"></i><b>Real support</b><span>Call or WhatsApp us</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="wrap">
+      <div class="head"><h2>Shop by category</h2><a href="#products" data-filter="all" class="link">View all categories <i class="ri-arrow-right-long-line"></i></a></div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="wrap">
+      <div class="head"><h2>Featured products</h2><a href="#products" data-filter="all" class="link">View all products <i class="ri-arrow-right-long-line"></i></a></div>
+      <div class="filters" id="filters" role="tablist" aria-label="Filter products"></div>
+      <div class="toolbar">
+        <p id="resultCount" aria-live="polite"></p>
+        <label>Sort by
+          <select id="sortSel">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="disc">Biggest discount</option>
+          </select>
+        </label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty" id="emptyMsg" hidden>No products match your search. Try a different word or pick another category.</p>
+    </div>
+  </section>
+
+  <section class="section" id="brands">
+    <div class="wrap">
+      <div class="head stack"><h2>Featured brands</h2><p>Products from the world's most trusted technology companies.</p></div>
+      <div class="marquee"><div class="track" id="brandTrack"></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="deals">
+    <div class="wrap">
+      <div class="offer">
+        <div class="offer-text">
+          <p class="tag"><i class="ri-price-tag-3-fill"></i> Summer sale</p>
+          <h2>Performance <span>without limits</span></h2>
+          <p class="off">Up to <b>50%</b> off</p>
+          <p>Premium laptops designed for work, creativity and everyday performance.</p>
+          <div class="timer" id="timer" aria-label="Sale ends in">
+            <div><b id="tD">00</b><span>Days</span></div>
+            <div><b id="tH">00</b><span>Hours</span></div>
+            <div><b id="tM">00</b><span>Mins</span></div>
+            <div><b id="tS">00</b><span>Secs</span></div>
+          </div>
+          <a href="#products" class="btn btn-green" data-filter="laptop"><i class="ri-shopping-bag-line"></i> Buy now</a>
+        </div>
+        <div class="offer-img"><img src="XPS 16.png" alt="Dell XPS 16 laptop"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="head center">
+        <span class="pill"><i class="ri-shield-check-fill"></i> Trusted by 5,000+ customers</span>
+        <h2>Customer satisfaction comes first</h2>
+        <p>Premium products, secure shopping and service that holds up on every order.</p>
+      </div>
+      <div class="review-grid" id="reviewGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="policies">
+    <div class="wrap">
+      <div class="head center"><h2>Shipping, returns and warranty</h2><p>Clear policies, so you know what to expect before you order.</p></div>
+      <div class="faq">
+        <details open><summary>Shipping</summary><p>Shipping is free on every order. After you order, we call to confirm your address and share the delivery time for your city.</p></details>
+        <details><summary>Returns and refunds</summary><p>Unused products in original packaging can be returned within 7 days of delivery. Refunds go back to your original payment method once we receive and check the item.</p></details>
+        <details><summary>Warranty</summary><p>Every product comes with its brand warranty. Keep your invoice, and contact us if you need help making a claim.</p></details>
+        <details><summary>Payment methods</summary><p>Pay by cash on delivery or bank transfer. Your details are only used to process your order.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div class="contact-left">
+          <h2>Get the latest tech deals and updates</h2>
+          <p>Subscribe or reach out for offers, new arrivals and expert support. We help you find the right product.</p>
+          <ul class="contact-list">
+            <li><span><i class="ri-phone-line"></i></span> <a href="tel:+923001234567">+92 300 1234567</a></li>
+            <li><span><i class="ri-whatsapp-line"></i></span> <a href="https://wa.me/923001234567" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+            <li><span><i class="ri-mail-line"></i></span> <a href="mailto:support@anastech.com">support@anastech.com</a></li>
+            <li><span><i class="ri-map-pin-line"></i></span> Karachi, Pakistan</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <label>Your name<input type="text" id="name" placeholder="Name" autocomplete="name"><small class="err"></small></label>
+          <label>Your email<input type="email" id="email" placeholder="Email" autocomplete="email"><small class="err"></small></label>
+          <label>Your phone<input type="tel" id="phone" placeholder="03XX XXXXXXX" autocomplete="tel"><small class="err"></small></label>
+          <label>What are you interested in?
+            <select id="category">
+              <option value="">Select a category</option>
+              <option>Laptops</option><option>Smartphones</option><option>Headphones</option>
+              <option>Smart watches</option><option>Cameras</option><option>Accessories</option><option>Other</option>
+            </select><small class="err"></small>
+          </label>
+          <button type="submit" class="btn btn-dark"><i class="ri-send-plane-fill"></i> Send message</button>
+          <p class="form-ok" id="formOk" hidden>Thanks! We received your message and will reply soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a href="#top" class="logo light">Anas <span>Tech</span></a>
+      <p class="f-desc">Premium gadgets and accessories built for modern users.</p>
+      <div class="social">
+        <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+      </div>
+    </div>
+    <div class="foot-col"><h3>Shop</h3><a href="#products" data-filter="laptop">Laptops</a><a href="#products" data-filter="phone">Phones</a><a href="#categories">Accessories</a><a href="#products">Gaming</a><a href="#deals">Deals</a></div>
+    <div class="foot-col"><h3>Support</h3><a href="#contact">Contact</a><a href="#policies">FAQ</a><a href="#policies">Shipping</a><a href="#policies">Returns</a><a href="#policies">Warranty</a></div>
+    <div class="foot-col"><h3>Company</h3><a href="#reviews">About us</a><a href="#policies">Privacy policy</a><a href="#policies">Terms &amp; conditions</a></div>
+  </div>
+  <p class="copy">© <span id="year"></span> Anas Tech. All rights reserved.</p>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-head"><h3>Your cart</h3><button class="icon-btn" id="closeCart" aria-label="Close cart"><i class="ri-close-line"></i></button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>Total</span><b id="cartTotal">PKR 0</b></div>
+    <button class="btn btn-primary full" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+
+<div class="modal" id="checkout" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+  <div class="modal-box">
+    <button class="icon-btn modal-x" id="coClose" aria-label="Close checkout"><i class="ri-close-line"></i></button>
+    <form id="coForm" novalidate>
+      <h3 id="coTitle">Checkout</h3>
+      <div class="co-sum" id="coSum"></div>
+      <label>Full name<input type="text" id="coName" autocomplete="name"><small class="err"></small></label>
+      <label>Phone<input type="tel" id="coPhone" autocomplete="tel" placeholder="03XX XXXXXXX"><small class="err"></small></label>
+      <label>Delivery address<input type="text" id="coAddr" autocomplete="street-address"><small class="err"></small></label>
+      <label>City<input type="text" id="coCity" autocomplete="address-level2" value="Karachi"><small class="err"></small></label>
+      <fieldset class="pay">
+        <legend>Payment method</legend>
+        <label><input type="radio" name="pay" value="Cash on delivery" checked> Cash on delivery</label>
+        <label><input type="radio" name="pay" value="Bank transfer"> Bank transfer</label>
+      </fieldset>
+      <button type="submit" class="btn btn-primary full" id="coSubmit">Place order</button>
+    </form>
+    <div id="coDone" hidden>
+      <i class="ri-checkbox-circle-fill done-ic"></i>
+      <h3>Order placed</h3>
+      <p id="coMsg"></p>
+      <button class="btn btn-primary full" id="coOk">Continue shopping</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="ri-arrow-up-line"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
